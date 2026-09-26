@@ -22,7 +22,7 @@ Here are some ideas to get you started:
   <ul align="center">
    <summary><h1 style="display: inline-block">>_Hi! 👋</h1>
 
-   <h2>Full Stack Engineer with a passion for building impactful projects.</h2></summary>
+   <h2>With a passion for building impactful projects.</h2></summary>
   </ul>
 </div>
 
