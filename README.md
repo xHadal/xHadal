@@ -35,7 +35,7 @@ Here are some ideas to get you started:
 
 <h2>⚡ &nbsp;Current Role</h2>
 
-<p>Senior Front End Engineer (remote) at <a href="https://chiralkit.dev/" target="_blank">Chiralkit</a></p>
+<p>Founder Engineer at <a href="https://chiralkit.dev/" target="_blank">Chiralkit</a></p>
 
 <h2> 🤝🏻 &nbsp;Looking for</h2>
 
