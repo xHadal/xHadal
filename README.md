@@ -28,7 +28,7 @@ Here are some ideas to get you started:
 
 
 <p align="center">
-.
+I have always been curious and self-thought, interested in how things have been created and how far we have become as human beings, feeling glad to be part of it.
 
 </p>
 <!--<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">-->
@@ -88,22 +88,5 @@ Here are some ideas to get you started:
 ![Photoshop](https://img.shields.io/badge/-Photoshop-05122A?style=for-the-badge&logo=adobe-photoshop)&nbsp;
 ![Jira](https://img.shields.io/badge/-Jira-05122A?style=for-the-badge&logo=jira)&nbsp;
 ![Atlassian](https://img.shields.io/badge/-Atlassian-05122A?style=for-the-badge&logo=atlassian)&nbsp;
-
-
-<h2> ⚙️ &nbsp;GitHub Analytics</h2>
-
-<p align="center">
-<a href="https://github.com/xHadal">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=xHadal&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=xHadal&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-</p>
-
-
-<!--- snake -->
-<div align="center">
-  <img  src="https://github.com/1999AZZAR/1999AZZAR/blob/main/resources/img/grid-snake.svg"
-       alt="snake" /></a>
-</div>
 
 
